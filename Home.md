@@ -7,4 +7,4 @@ Transforms
 
 
 steiltjes is 1/(z-x)
-cauchy is stieltjes/(2π*im)
+cauchy is -stieltjes/(2π*im)
